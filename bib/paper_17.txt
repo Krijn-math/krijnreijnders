@@ -1,7 +1,11 @@
-@misc{faster-smt,
+@article{faster-smt, 
+      title={Divide-and-Pair: Faster subgroup membership testing for elliptic curves}, 
+      volume={2027}, url={https://tches.iacr.org/index.php/TCHES/article/view/13592}, 
+      DOI={10.46586/tches.v2027.i1.544-565}, 
+      number={1}, 
+      journal={IACR Transactions on Cryptographic Hardware and Embedded Systems},
       author={Dai, Yu and El Housni, Youssef and Koshelev, Dimitri and Reĳnders, Krĳn},
-      title = {Divide-and-Pair: Faster subgroup membership testing for elliptic curves},
-      howpublished = {Cryptology {ePrint} Archive, Paper 2026/749},
-      year = {2026},
-      url = {https://eprint.iacr.org/2026/749}
+      year={2026},
+      month={Dec.},
+      pages={544–565}
 }

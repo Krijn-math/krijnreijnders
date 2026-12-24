@@ -1,7 +1,8 @@
-@misc{supersingular-digraphs,
-      author={Decru, Thomas and Reĳnders, Krĳn},
-      title = {Expander properties of superspecial isogeny digraphs with level structure},
-      howpublished = {Cryptology {ePrint} Archive, Paper 2026/500},
-      year = {2026},
-      url = {https://eprint.iacr.org/2026/500}
+@inproceedings{decru2026expander,
+  title={Expander properties of superspecial isogeny digraphs with level structure},
+  author={Decru, Thomas and Reĳnders, Krĳn},
+  booktitle={Annual International Cryptology Conference},
+  pages={478--505},
+  year={2026},
+  organization={Springer}
 }
